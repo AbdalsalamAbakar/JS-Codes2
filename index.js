@@ -138,3 +138,27 @@ function isEven(num) {
 }
 console.log(isEven(4));
 
+let name3 = "Abdalsalam Abakar Abdalkareem Bakr"; 
+let Age = 28;
+let isAstudent = true;
+
+document.getElementById("p1").textContent = `My Name Is: ${name3}`;
+document.getElementById('p2').textContent = `I am ${Age} years old`;
+document.getElementById('p3').textContent = `I am enrolled at school: ${isAstudent}`;
+
+
+
+
+let Age1 = 20;
+console.log(`you are ${Age1} years old`);
+
+
+// arithmetic operators
+let graduates = 100;
+graduates = graduates + 2;
+graduates = graduates - 2;
+graduates = graduates % 2;
+graduates = graduates / 2;
+graduates = graduates ** 2;
+
+console.log(graduates);
