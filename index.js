@@ -265,8 +265,17 @@ username = window.prompt("enter your name");
 }
 console.log(`hello ${username}`);
 
+//prompt with cancel button
 let username1 = "";
 while (username1 === "" || username1 === null){ 
 username1 = window.prompt("enter your name");
 }
 console.log(`hello ${username1}`);
+
+
+// prompt with number validation
+let y1 = prompt("enter a number");
+while (isNaN(y1) || y1 === "" || y1 === null) {
+    y1 = prompt("enter a valid number");
+}
+console.log(`you entered ${y1}`);
